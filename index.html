@@ -1,0 +1,169 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Resonance</title>
+    <!-- css link -->
+    <link rel="stylesheet" href="./style.css">
+    <!-- bootstrap cdn -->
+    <!-- <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous"> -->
+    <!-- tailwind css cdn -->
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+    <!-- fontawsome cdn -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css" integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <!-- google fonts cdn -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Dancing+Script:wght@400..700&family=Playfair+Display:ital,wght@0,400..900;1,400..900&family=Roboto+Condensed:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet">
+</head>
+<body class="bg-gradient-to-b from-gray-100 to-gray-300">
+    <div>
+        <!-- Navbar -->
+        <header class="absolute top-0 left-0 w-full flex justify-between items-center px-8 py-6 z-20">
+            <!-- Logo -->
+            <div class="flex items-center space-x-2">
+            <i class="fa-solid fa-headphones text-gray-700 text-2xl"></i>
+            <span class="text-stone-800 font-semibold text-2xl">Resonance</span>
+            </div>
+
+            <!-- Navigation -->
+            <nav class="hidden md:flex space-x-8 text-gray-600 font-medium navbara">
+                <a href="#" class="text-gray-800" >Home</a>
+                <a href="#" >Tech Specs</a>
+                <a href="#" class="px-5 py-2 rounded-full bg-gradient-to-r from-gray-300 to-gray-400 text-white font-medium shadow-md hover:opacity-90">Compare</a>
+            </nav>
+        </header>
+
+        <!-- Hero Section -->
+        <section class="relative min-h-screen flex flex-col items-center justify-center text-center px-6">
+            <!-- Headphones Image -->
+            <div class="relative z-10">
+                <img src="./images/headphone.png" alt="Headphones" class="max-w-md md:max-w-2xl mx-auto">
+            </div>
+
+            <!-- Text Overlay -->
+            <div class="absolute inset-0 flex flex-col items-center justify-center text-center">
+            <h1 class="overlay z-10">Resonance</h1>
+            <p class="overlayp">Aura Pro II</p>
+            </div>
+        </section>
+
+        <!-- Carousal Section -->
+        <h1 class="text-5xl font-bold text-center ">Your Style. Your Sound.</h2>
+        <p class="text-center text-2xl py-6">Studio-grade acoustics that dissolve distractions and awaken clarity.</p>
+        <div class="row flex justify-center">
+            <div class="col-md-4">
+                 <img src="./images/head3.png" alt="Headphone" >   
+            </div>
+            <div class="col-md-4">
+                 <img src="./images/head1.png" alt="Headphone">   
+            </div>
+            <div class="col-md-4">
+                 <img src="./images/head2.png" alt="Headphone">   
+            </div>
+        </div>
+        <div class="text-center">
+            <span class="dot yellow"></span>
+            <span class="dot green"></span>
+            <span class="dot red"></span>
+        </div>
+        <p class="text-center text-xl py-6 text-gray-600">Choose a colour that fits your flow</p>
+
+        <!-- Feature Section -->
+         <div class="flex items-center justify-center py-6" >
+            <div class="max-w-5xl w-full bg-gradient-to-b from-gray-200 to-orange-200 rounded-2xl  flex flex-col md:flex-row items-center gap-6">
+                <div class="flex-1 text-center md:text-left">
+                    <h2 class="text-xl md:text-2xl font-medium text-gray-800 p-9">
+                        Deep lows. Lush mids. <br>
+                        Airy highs. All perfectly <br>
+                         in balance.
+                    </h2>
+                </div>
+                <div class="flex-1 flex justify-center">
+                    <img src="./images/model.png" alt="Headphones" class="rounded-2xl max-w-full h-auto">
+                </div>
+            </div>
+         </div>
+
+         <!-- Feature Section -->
+        <div>
+            <h1 class="text-4xl font-bold text-center pt-6 ">Every Detail Matters</h2>
+            <p class="text-center text-xl py-6">From the stich to the signal, precision lives here.</p>
+            <div class="row flex justify-center gap-9">
+                <div class="col-md-4">
+                    <img src="./images/detail1.png" alt="Headphone" >   
+                </div>
+                <div class="col-md-4">
+                    <img src="./images/detail2.png" alt="Headphone">   
+                </div>
+                <div class="col-md-4">
+                    <img src="./images/detail3.png" alt="Headphone">   
+                </div>
+            </div>
+        </div>
+
+        <!-- Personalize Section -->
+         <div>
+            <section class="relative min-h-screen flex flex-col items-center justify-center">
+            <!-- Headphones Image -->
+            <div class="relative z-10 p-9">
+                <img src="./images/listening.jpg" alt="Headphones" class="max-w-full md:max-w-5xl mx-auto">
+            </div>
+
+            <!-- Text Overlay -->
+            <div class="absolute inset-0 flex flex-col items-center justify-center text-center">
+            <h1 class="text-3xl z-10 py-6 font-bold text-white">Dream like Sound</h1>
+            <p class="text-2xl z-10 pb-6 text-gray-300">Starting at $340 - Available Now</p>
+            <button class="z-10 px-4 py-2 text-lg bg-gray-600 text-white border border-white rounded-xl hover:bg-gray-700">Buy Now</button>
+             </section>
+         </div>
+
+         <!-- footer -->
+          <footer class="bg-stone-200 py-16 py-16">
+            <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
+                <h2 class="text-2xl sm:text-3xl font-serif font-semibold  mb-6">
+                    Sound. Presence. Purpose.
+                </h2>
+                <p class="text-m sm:text-l mb-10">
+                    Focused on crafting immersive audio experiences.
+                    <br>
+                    We believe sound should not just be heard—it should move you.
+                </p>
+
+            <div class="flex justify-center space-x-4 mb-20">
+                <button class="px-6 py-2 border border-stone-400 bg-white text-stone-800 rounded-full text-lg font-medium shadow-sm hover:bg-stone-50">
+                    Aura Pro II
+                </button>
+                <button class="px-6 py-2 border border-stone-400 bg-white text-stone-800 rounded-full text-lg font-medium shadow-sm hover:bg-stone-50">
+                    Flow II
+                </button>
+            </div>
+
+            <div class="border-t border-stone-300 pt-6 flex flex-col sm:flex-row justify-between items-center text-stone-700 text-sm">
+                <div class="flex items-center space-x-2 mb-4 sm:mb-0">
+                    <i class="fa-solid fa-headphones"></i>
+                    <span class="text-lg font-semibold text-stone-800">Resonance</span>
+                </div>
+
+                <div class="flex flex-col sm:flex-row items-center space-y-4 sm:space-y-0 sm:space-x-8">
+                    <p>&copy; 2025 Resonance. All rights reserved.</p>
+                    <div class="flex space-x-4">
+                        <a href="#" class="text-stone-700 hover:text-stone-900">
+                            <i class="fa-brands fa-facebook"></i>
+                        </a>
+                        <a href="#" class="text-stone-700 hover:text-stone-900">
+                            <i class="fa-brands fa-instagram"></i>
+                        </a>
+                        <a href="#" class="text-stone-700 hover:text-stone-900">
+                            <i class="fa-brands fa-github"></i>
+                        </a>
+                    </div>
+                </div>
+            </div>
+    </div>
+</footer>
+    </div>
+</body>
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js" integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI" crossorigin="anonymous"></script>
+</html>

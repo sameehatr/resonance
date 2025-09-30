@@ -1,0 +1,39 @@
+.navbara a{
+    text-decoration: none;
+    color: rgb(61, 57, 57);
+}
+.overlay{
+    font-size: 150px;
+    color: oklch(40.448% 0.04227 83.219);
+    font-weight: bolder;
+}
+.overlayp{
+    font-size: 180px;
+    color: rgb(160, 156, 156);
+    font-weight: bold;
+}
+.dot {
+  height: 35px;
+  width: 35px;
+  background-color: #bbb;
+  border-radius: 50%;
+  display: inline-block;
+}
+.yellow{
+    background-color: rgb(209, 209, 52);
+}
+.green{
+    background-color: rgb(40, 94, 16);
+}
+.red{
+    background-color: rgb(149, 44, 44);
+}
+
+@media screen and (max-width: 769px) {
+  .overlay {
+    font-size: 60px;
+  }
+  .overlayp{
+    font-size: 100px;
+  }
+}
